@@ -1,0 +1,24 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: rgba(28, 28, 28, 0.986);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#loader img {
+  width: 480px;
+  height: 480px;
+  animation: girar 2s linear infinite;
+}
+
+@keyframes girar {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
